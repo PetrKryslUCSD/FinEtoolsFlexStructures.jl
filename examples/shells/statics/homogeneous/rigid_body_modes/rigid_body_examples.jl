@@ -62,7 +62,7 @@ end
 println("as released: ", round.(rigid_body_residuals(), sigdigits = 2))
 
 # The same function with the two terms corrected
-@eval FEMMShellT3FFModule function _transfmat_a_to_e!(T, A_Es, gradN_e)
+@eval FEMMShellT3FFModule function _transfmat_a_to_e!(__NN, __NDOF, T, A_Es, gradN_e)
     T .= zero(eltype(T))
     for i = 1:__NN
         roffst = (i - 1) * __NDOF
