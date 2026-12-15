@@ -126,7 +126,7 @@ I implemented, even though this is based on the central point.
 #         complete_lt!(elmat)
 #         # Now treat the transformation from the element to the nodal triad
 #         _nodal_triads_e!(A_Es, nvalid, E_G, normals, normal_valid, fes.conn[i])
-#         _transfmat_a_to_e!(T, A_Es, gradN_e)
+#         _transfmat_a_to_e!(__NN, __NDOF, T, A_Es, gradN_e)
 #         # Transform the elementwise matrix into the nodal coordinates
 #         transformwith(elmat, T)
 #         # Bending diagonal stiffness coefficients

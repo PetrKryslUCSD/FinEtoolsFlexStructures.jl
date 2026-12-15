@@ -29,6 +29,7 @@
 
 ## News
 
+- 12/15/2026: Extract common code in shells.
 - 10/24/2026: Fixed inconsistency of angle required to rotate nodal normals to element frame.
 - 10/23/2026: Transformation bug fixed for all shells.
 - 07/03/2026: Implemented layered plates for Q4RS.
