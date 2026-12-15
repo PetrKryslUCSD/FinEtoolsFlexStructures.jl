@@ -1,6 +1,7 @@
 using LinearAlgebra
 using FinEtools
 using FinEtoolsDeforLinear
+using FinEtoolsFlexStructures
 using FinEtoolsFlexStructures.FESetShellT3Module: FESetShellT3
 using FinEtoolsFlexStructures.FEMMShellT3FFModule
 using FinEtoolsFlexStructures.RotUtilModule: initial_Rfield
@@ -62,7 +63,7 @@ end
 println("as released: ", round.(rigid_body_residuals(), sigdigits = 2))
 
 # The same function with the two terms corrected
-@eval FEMMShellT3FFModule function _transfmat_a_to_e!(__NN, __NDOF, T, A_Es, gradN_e)
+@eval FinEtoolsFlexStructures.ShellCommonModule function _transfmat_a_to_e!(__NN, __NDOF, T, A_Es, gradN_e)
     T .= zero(eltype(T))
     for i = 1:__NN
         roffst = (i - 1) * __NDOF
