@@ -39,6 +39,8 @@ include("FEMMPointMassModule.jl")
 
 include("FEMMPointGroundedSpringModule.jl")
 
+include("ShellCommonModule.jl")
+
 include("FEMMShellT3FFModule.jl")
 include("FEMMShellT3FFCompModule.jl")
 
